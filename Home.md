@@ -3,7 +3,7 @@
 [「大学演習　熱学・統計力学」](https://www.amazon.co.jp/dp/4785380322)（久保 亮五 著、裳華房）、通称 **久保統計** の演習問題を、
 AI を使って解いた解答です。
 
-- [Markdown のままで見る](https://github.com/uzanka/kubo-toukei/blob/main/contents.md)場合は、一部Texが正しく表示されません。
+- [Markdown のままで見る](https://github.com/uzanka/kubo-toukei/blob/main/index.md)場合は、一部Texが正しく表示されません。
 - このページには解答のみを載せています。
 - 問題、解答例は原本を参照してください。
 - 解答作成中に見つけた原本の誤植または矛盾点については、[正誤表](Book-Errata.md) を参照してください。
